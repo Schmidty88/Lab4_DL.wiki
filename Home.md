@@ -3,7 +3,7 @@ In this lab we were tasked with changing data sets for text models. We found our
 
 Our first test was on the Cnn model. As I said above we used a data set pulled from wiki and put into our file to read. To our surprise the accuracy for this data was 97% which is really good for any model being used. Although we were curious if the accuracy could get better or if it was a fluke we changed some parameter around and got a lower accuracy but only by a couple percent. With that finding we are able to conclude that the original parameters used are the better option and that the results are not a fluke. Below will show the parameters that we used the output given to us.
 
-![]((https://github.com/Schmidty88/Lab4_DL/blob/master/Documentation/CNN/CMM_parameters.PNG)
+![](https://github.com/Schmidty88/Lab4_DL/blob/master/Documentation/CNN/CMM_parameters.PNG)
 
 ![](https://github.com/Schmidty88/Lab4_DL/blob/master/Documentation/CNN/CNN_output.PNG)
 
