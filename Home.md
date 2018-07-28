@@ -25,9 +25,11 @@ Code
 In this part we also used tensorFlow to help examine the data and accuracy and loss. Below are the graphs.
 
 Accuracy
+
 ![](https://github.com/Schmidty88/Lab4_DL/blob/master/Documentation/Rnn/rnn_acc_tf.PNG)
 
 Loss
+
 ![](https://github.com/Schmidty88/Lab4_DL/blob/master/Documentation/Rnn/loss_rnn_tf.PNG)
 
 TensorBoard Graph
